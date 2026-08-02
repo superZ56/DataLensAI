@@ -15,7 +15,9 @@ export default function LineChart({ xTitle, yTitle, data }: ChartInput) {
     }
 
     const seriesNames = [...new Set(data.flat().map(([name]) => name))];
-    const xValues = [...new Set(data.flat().map(([, x]) => x))].sort((a, b) => a - b);
+    const xValues = [...new Set(data.flat().map(([, x]) => x))].sort((a, b) =>
+      typeof a === "number" && typeof b === "number" ? a - b : String(a).localeCompare(String(b))
+    );
 
     const series = seriesNames.map((name) => ({
       name,

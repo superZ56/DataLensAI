@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+groq
+python-dotenv
+ddgs
+beautifulsoup4
+lxml
+requests
+pydantic
