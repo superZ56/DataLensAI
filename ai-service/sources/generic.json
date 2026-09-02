@@ -1,0 +1,117 @@
+{
+  "theme": "generic",
+  "keywords": [],
+  "apis": [
+    {
+      "nom": "World Bank API",
+      "description": "Superficie et population des pays (indicateurs officiels, gratuits).",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["superficie", "area", "surface", "pays", "country", "population"],
+      "params": {}
+    },
+    {
+      "nom": "Wikipedia API",
+      "description": "Contenu et statistiques d'articles (pageviews).",
+      "url": "https://fr.wikipedia.org/w/api.php",
+      "priorite": 5,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["article", "encyclopedie", "page"],
+      "params": {}
+    },
+    {
+      "nom": "Open Food Facts API",
+      "description": "Produits alimentaires : nom et nutriscore.",
+      "url": "https://world.openfoodfacts.org/cgi/search.pl",
+      "priorite": 4,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["aliment", "nourriture", "nutriscore", "produit alimentaire", "nutrition"],
+      "params": {}
+    },
+    {
+      "nom": "PokeAPI",
+      "description": "Encyclopedie Pokemon : liste des especes.",
+      "url": "https://pokeapi.co/api/v2/pokemon",
+      "priorite": 4,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["pokemon", "pokedex"],
+      "params": {}
+    },
+    {
+      "nom": "Dog API",
+      "description": "Races de chiens et nombre de sous-races.",
+      "url": "https://dog.ceo/api/breeds/list/all",
+      "priorite": 4,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["chien", "dog", "race de chien"],
+      "params": {}
+    },
+    {
+      "nom": "Cat API",
+      "description": "Races de chats et esperance de vie.",
+      "url": "https://api.thecatapi.com/v1/breeds",
+      "priorite": 4,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["chat", "cat", "race de chat"],
+      "params": {}
+    },
+    {
+      "nom": "ip-api",
+      "description": "Geolocalisation d'une adresse IP (pays, ville, FAI).",
+      "url": "http://ip-api.com/json",
+      "priorite": 4,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["adresse ip", "ip address", "geolocalisation ip"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "Wikipedia",
+      "url": "https://fr.wikipedia.org",
+      "priorite": 3,
+      "langue": "fr",
+      "description": "Encyclopedie libre, repli general.",
+      "fiabilite": 5
+    },
+    {
+      "nom": "Our World in Data",
+      "url": "https://ourworldindata.org",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Donnees mondiales compilees depuis des sources officielles.",
+      "fiabilite": 8
+    },
+    {
+      "nom": "Statista",
+      "url": "https://www.statista.com",
+      "priorite": 4,
+      "langue": "en",
+      "description": "Portail de statistiques (fiabilite moyenne).",
+      "fiabilite": 6
+    },
+    {
+      "nom": "data.gov",
+      "url": "https://data.gov",
+      "priorite": 3,
+      "langue": "en",
+      "description": "Portail open data du gouvernement americain.",
+      "fiabilite": 9
+    }
+  ]
+}

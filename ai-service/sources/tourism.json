@@ -1,0 +1,35 @@
+{
+  "theme": "tourism",
+  "keywords": ["tourisme", "tourism", "touriste", "tourist", "voyage", "travel", "hotel", "visiteur", "visitor", "arrivees", "arrivals", "depenses touristiques", "hotels"],
+  "apis": [
+    {
+      "nom": "World Bank Tourism API",
+      "description": "Arrivees de touristes internationaux et depenses par pays.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["tourisme", "tourist", "arrivees", "arrivals", "visiteur"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "UNWTO",
+      "url": "https://www.unwto.org/tourism-statistics",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Organisation mondiale du tourisme : statistiques officielles.",
+      "fiabilite": 10
+    },
+    {
+      "nom": "Eurostat Tourism",
+      "url": "https://ec.europa.eu/eurostat/web/tourism",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Statistiques touristiques europeennes.",
+      "fiabilite": 9
+    }
+  ]
+}

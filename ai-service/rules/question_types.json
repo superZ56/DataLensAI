@@ -1,0 +1,58 @@
+{
+  "evolution": {
+    "label": "Evolution dans le temps",
+    "chart": "line",
+    "description": "Une valeur (ou plusieurs series) mesuree sur une periode d'annees.",
+    "strategy": "Chercher d'abord une source avec series historiques (World Bank, Eurostat, Our World in Data). Si aucune API ne repond, lancer UNE recherche web PAR ANNEE et extraire la valeur reelle de chaque annee.",
+    "schema": "category = annee ; value = valeur ; series = {pays/serie: valeur} si plusieurs series sur les memes annees.",
+    "warning": "Ne jamais transformer des valeurs d'annees isolees en suite inventee. Si une annee manque, la laisser vide ou l'estimer en le mentionnant."
+  },
+  "ranking": {
+    "label": "Classement",
+    "chart": "bar",
+    "description": "Entites classees par une valeur numerique, du plus grand au plus petit.",
+    "strategy": "Sources : World Bank, classements officiels (FIFA, etc.). Limiter la liste aux 15 premiers. Utiliser horizontal_bar si les noms sont longs.",
+    "schema": "category = entite (pays, produit, framework...) ; value = metrique.",
+    "warning": "Une colonne de rang (1er, 2e...) n'est PAS une valeur. Ne pas trier une serie temporelle."
+  },
+  "comparison": {
+    "label": "Comparaison",
+    "chart": "bar",
+    "description": "Comparer plusieurs entites ou plusieurs series sur un meme axe.",
+    "strategy": "Sources : World Bank, Eurostat, API de domaine. Si plusieurs entites sur plusieurs annees : series multiples sur un line/bar.",
+    "schema": "category = entite ou annee ; series = {entite: valeur} pour comparer sur le meme axe.",
+    "warning": "Comparer les memes unites, jamais population avec PIB dans le meme graphique."
+  },
+  "distribution": {
+    "label": "Repartition d'un tout",
+    "chart": "pie",
+    "description": "Comment un tout se repartit entre plusieurs parts (max 8 parts).",
+    "strategy": "Sources : bases officielles (mix energetique, part de marche, repartition budgetaire).",
+    "schema": "category = part ; value = part (en % ou en valeur absolue).",
+    "warning": "Les parts doivent sommer vers le total de facon plausible. Si plus de 8 parts, preferer bar."
+  },
+  "correlation": {
+    "label": "Relation entre deux variables",
+    "chart": "scatter",
+    "description": "Comment deux variables evoluent l'une par rapport a l'autre.",
+    "strategy": "Sources : World Bank (ex: PIB par habitant vs esperance de vie), datasets par pays.",
+    "schema": "category = entite ; value = variable Y ; options.x_value = variable X.",
+    "warning": "Une correlation n'est pas une causalite. Ne pas l'affirmer dans l'analyse."
+  },
+  "single_value": {
+    "label": "Valeur unique",
+    "chart": "gauge",
+    "description": "Une seule valeur actuelle (population du monde, temperature du jour...).",
+    "strategy": "Sources : World Bank (derniere annee), Open-Meteo, API de domaine.",
+    "schema": "category = contexte ; value = valeur.",
+    "warning": "Preciser la date de la valeur et la source."
+  },
+  "general": {
+    "label": "Question generale",
+    "chart": "bar",
+    "description": "Cas par defaut : donner les donnees disponibles les plus pertinentes.",
+    "strategy": "Utiliser le catalogue de sources, puis la recherche web vers les sites les plus fiables (gouv, .org, organisations internationales).",
+    "schema": "category = entite ; value = metrique.",
+    "warning": "Toujours afficher la source et la date. Ne jamais inventer de statistique."
+  }
+}

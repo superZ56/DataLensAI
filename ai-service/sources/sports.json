@@ -1,0 +1,43 @@
+{
+  "theme": "sports",
+  "keywords": ["sport", "football", "soccer", "basket", "basketball", "tennis", "formule 1", "f1", "rugby", "athletisme", "jeux olympiques", "olympics", "record", "champion", "but", "goal", "coupe du monde", "world cup"],
+  "apis": [
+    {
+      "nom": "TheSportsDB API",
+      "description": "Statistiques sportives gratuites (version demo sans cle complete).",
+      "url": "https://www.thesportsdb.com/api/v1/json/3",
+      "priorite": 3,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["football", "soccer", "basket", "sport", "ligue", "league"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "L'Equipe",
+      "url": "https://www.lequipe.fr",
+      "priorite": 2,
+      "langue": "fr",
+      "description": "Resultats et classements sportifs francais.",
+      "fiabilite": 7
+    },
+    {
+      "nom": "ESPN",
+      "url": "https://www.espn.com",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Resultats et statistiques sportives internationales.",
+      "fiabilite": 7
+    },
+    {
+      "nom": "FIFA",
+      "url": "https://www.fifa.com/fifa-world-ranking",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Classements officiels FIFA des equipes nationales.",
+      "fiabilite": 10
+    }
+  ]
+}

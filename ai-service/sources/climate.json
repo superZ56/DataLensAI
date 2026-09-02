@@ -1,0 +1,68 @@
+{
+  "theme": "climate",
+  "keywords": ["climat", "climate", "rechauffement", "global warming", "temperature mondiale", "precipitation", "niveau de la mer", "sea level", "emissions", "co2", "gaz a effet de serre", "greenhouse gas", "glacier", "fonte"],
+  "apis": [
+    {
+      "nom": "NASA POWER API",
+      "description": "Donnees climatologiques et meteo historiques de la NASA (gratuit, sans cle).",
+      "url": "https://power.larc.nasa.gov/api/temporal/daily/point",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["climat", "temperature", "precipitation", "radiation"],
+      "params": {}
+    },
+    {
+      "nom": "Open-Meteo Historical API",
+      "description": "Series climatiques historiques par ville (reanalyses ERA5).",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["climat", "temperature historique"],
+      "params": {}
+    },
+    {
+      "nom": "World Bank CO2 API",
+      "description": "Emissions de CO2 par pays (kt) et consommation energetique, donnees officielles.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 3,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["emissions", "co2", "gaz a effet de serre", "greenhouse gas"],
+      "params": {}
+    },
+    {
+      "nom": "Open-Meteo Air Quality API",
+      "description": "Polluants pm10/pm2.5 par ville (donnees officielles CAMS).",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "priorite": 4,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["qualite de l air", "air quality", "pollution", "aqi", "pm2.5"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "NASA Climate",
+      "url": "https://climate.nasa.gov",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Vital signs du climat terrestre (temperature, CO2, glace).",
+      "fiabilite": 10
+    },
+    {
+      "nom": "Our World in Data Climate",
+      "url": "https://ourworldindata.org/co2-and-greenhouse-gas-emissions",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Emissions CO2 par pays et par secteur.",
+      "fiabilite": 8
+    }
+  ]
+}

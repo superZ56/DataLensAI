@@ -1,11 +1,14 @@
+"""CLI terminal : boucle asynchrone vers le pipeline LangGraph avec historique."""
+import asyncio
 import json
-from agent import ask_datalens
-from utils import log
+
+from core.logging import log
+from pipeline.graph import ask
 
 
-def main():
-    """Boucle terminale avec historique : conserve le contexte entre les questions"""
-    print("=== DataLensAI Agent ===")
+async def main():
+    """Boucle terminale : conserve le contexte entre les questions."""
+    print("=== DataLensAI ===")
     print("Tape 'exit' pour quitter\n")
 
     history = []
@@ -18,12 +21,11 @@ def main():
             continue
 
         try:
-            resultat = ask_datalens(question, history=history)
+            resultat = await ask(question, history=history)
             print("\n===== RESULTAT =====")
             print(json.dumps(resultat, indent=2, ensure_ascii=False))
             print("====================\n")
 
-            # Ajoute l'echange a l'historique pour la continuite
             if "error" not in resultat:
                 history.append({"role": "user", "content": question})
                 history.append({"role": "assistant", "content": json.dumps(resultat, ensure_ascii=False)})
@@ -36,4 +38,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    asyncio.run(main())

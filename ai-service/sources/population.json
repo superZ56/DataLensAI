@@ -1,0 +1,46 @@
+{
+  "theme": "population",
+  "keywords": ["population", "demographie", "demography", "habitants", "birth rate", "natalite", "mortalite", "death rate", "esperance de vie", "life expectancy", "densite", "density", "age moyen", "population mondiale"],
+  "apis": [
+    {
+      "nom": "World Bank API",
+      "description": "Population totale, densite, esperance de vie, taux de natalite par pays.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["population", "densite", "density", "natalite", "mortalite", "esperance de vie", "life expectancy"],
+      "params": {}
+    },
+    {
+      "nom": "Eurostat API",
+      "description": "Population des pays de l'Union europeenne (donnees officielles, par annee).",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["population europe", "europe", "ue", "union europeenne"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "Worldometers",
+      "url": "https://www.worldometers.info/world-population/",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Population mondiale et par pays, estimations en temps reel.",
+      "fiabilite": 7
+    },
+    {
+      "nom": "Our World in Data",
+      "url": "https://ourworldindata.org/population-growth",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Series demographiques historiques compilees (UN, World Bank).",
+      "fiabilite": 8
+    }
+  ]
+}

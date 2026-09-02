@@ -19,7 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "frontend_helpers/*": ["./frontend_helpers/*"]
     }
   },
   "include": [

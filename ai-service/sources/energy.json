@@ -1,0 +1,35 @@
+{
+  "theme": "energy",
+  "keywords": ["energie", "energy", "electricite", "electricity", "petrole", "oil", "gaz", "gas", "renouvelable", "renewable", "nucleaire", "nuclear", "consommation energie", "carbonne", "emissions", "co2", "charbon", "coal"],
+  "apis": [
+    {
+      "nom": "World Bank Energy API",
+      "description": "Donnees officielles par pays : emissions CO2 (kt), consommation d'energie, part renouvelable, electricite.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["energie", "energy", "electricite", "electricity", "co2", "emissions", "renouvelable", "renewable"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "Our World in Data Energy",
+      "url": "https://ourworldindata.org/energy",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Donnees mondiales d'energie et d'emissions CO2.",
+      "fiabilite": 8
+    },
+    {
+      "nom": "AIE / IEA",
+      "url": "https://www.iea.org/data-and-statistics",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Agence internationale de l'energie.",
+      "fiabilite": 10
+    }
+  ]
+}

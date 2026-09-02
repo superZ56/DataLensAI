@@ -1,0 +1,57 @@
+{
+  "theme": "weather",
+  "keywords": ["meteo", "weather", "temperature", "pluie", "precipitation", "neige", "snow", "vent", "wind", "humidite", "humidity", "climat", "climate", "canicule", "gel", "orage", "storm", "pollution air", "air quality"],
+  "apis": [
+    {
+      "nom": "Open-Meteo API",
+      "description": "Previsions et archive meteo gratuites, sans cle, par ville et coordonnees.",
+      "url": "https://api.open-meteo.com/v1/forecast",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["temperature", "precipitation", "pluie", "vent", "wind", "humidite", "humidity", "neige"],
+      "params": {}
+    },
+    {
+      "nom": "Open-Meteo Historical API",
+      "description": "Donnees climatiques historiques (reanalyses ERA5).",
+      "url": "https://archive-api.open-meteo.com/v1/archive",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["climat", "historique", "temperature moyenne"],
+      "params": {}
+    },
+    {
+      "nom": "Open-Meteo Air Quality API",
+      "description": "Indice de qualite de l'air et polluants par ville.",
+      "url": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "priorite": 3,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["pollution air", "air quality", "pm2.5"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "Meteo-France",
+      "url": "https://meteofrance.com",
+      "priorite": 1,
+      "langue": "fr",
+      "description": "Previsions officielles francaises.",
+      "fiabilite": 9
+    },
+    {
+      "nom": "Meteo France Climate",
+      "url": "https://meteofrance.com/climadiag-chiffres",
+      "priorite": 2,
+      "langue": "fr",
+      "description": "Donnees climatiques historiques en France.",
+      "fiabilite": 8
+    }
+  ]
+}

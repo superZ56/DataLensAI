@@ -1,0 +1,51 @@
+{
+  "theme": "economy",
+  "keywords": ["pib", "gdp", "inflation", "chomage", "unemployment", "economie", "economy", "croissance", "growth", "export", "import", "commerce", "trade", "pauvrete", "poverty", "richesse", "salaire", "wage", "recession", "taux de change", "exchange rate"],
+  "apis": [
+    {
+      "nom": "World Bank API",
+      "description": "Indicateurs economiques mondiaux : PIB, inflation, chomage, export/import, par pays et par annee.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["PIB", "GDP", "inflation", "chomage", "unemployment", "export", "import", "pauvrete", "poverty", "croissance", "growth", "PIB par habitant"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "INSEE",
+      "url": "https://www.insee.fr/fr/statistiques",
+      "priorite": 1,
+      "langue": "fr",
+      "description": "Statistiques officielles francaises : PIB, inflation, chomage, demographie.",
+      "fiabilite": 9
+    },
+    {
+      "nom": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/data/database",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Statistiques officielles de l'Union Europeenne.",
+      "fiabilite": 9
+    },
+    {
+      "nom": "Our World in Data",
+      "url": "https://ourworldindata.org",
+      "priorite": 3,
+      "langue": "en",
+      "description": "Donnees economiques compilees depuis des sources officielles.",
+      "fiabilite": 8
+    },
+    {
+      "nom": "Trading Economics",
+      "url": "https://tradingeconomics.com",
+      "priorite": 5,
+      "langue": "en",
+      "description": "Indicateurs macroeconomiques temps reel (fiabilite moyenne).",
+      "fiabilite": 6
+    }
+  ]
+}

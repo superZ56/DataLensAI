@@ -1,0 +1,46 @@
+{
+  "theme": "technology",
+  "keywords": ["technologie", "technology", "framework", "langage", "language", "programmation", "programming", "code", "github", "repo", "star", "developpeur", "developer", "api", "intelligence artificielle", "ai", "startup", "internet", "web", "logiciel", "software"],
+  "apis": [
+    {
+      "nom": "GitHub Search API",
+      "description": "Recherche de depots par mots-cles, tri par etoiles : popularite des frameworks et bibliotheques.",
+      "url": "https://api.github.com/search/repositories",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["etoiles", "stars", "frameworks", "repos", "github", "langage", "programmation", "framework javascript"],
+      "params": {}
+    },
+    {
+      "nom": "Stack Exchange API",
+      "description": "Statistiques de questions/tags sur Stack Overflow (interets des developpeurs).",
+      "url": "https://api.stackexchange.com/2.3/tags",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["tag", "question", "stack overflow", "interet"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "StatCounter",
+      "url": "https://gs.statcounter.com",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Parts de marche navigateurs, OS, moteurs de recherche.",
+      "fiabilite": 7
+    },
+    {
+      "nom": "BuiltWith",
+      "url": "https://trends.builtwith.com",
+      "priorite": 4,
+      "langue": "en",
+      "description": "Tendances d'utilisation des technologies web (fiabilite moyenne).",
+      "fiabilite": 6
+    }
+  ]
+}

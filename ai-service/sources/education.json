@@ -1,0 +1,35 @@
+{
+  "theme": "education",
+  "keywords": ["education", "education", "ecole", "school", "universite", "university", "etudiant", "student", "diplome", "alphabetisation", "literacy", "scolarisation", "enrollment", "depense education", "education spending"],
+  "apis": [
+    {
+      "nom": "World Bank Education API",
+      "description": "Indicateurs d'education : scolarisation, depenses, alphabetisation par pays.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["education", "scolarisation", "enrollment", "alphabetisation", "literacy", "depense education"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "UNESCO UIS",
+      "url": "https://uis.unesco.org",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Institut de statistiques de l'UNESCO : education et science.",
+      "fiabilite": 10
+    },
+    {
+      "nom": "Eurostat Education",
+      "url": "https://ec.europa.eu/eurostat/web/education-and-training",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Statistiques europeennes sur l'education.",
+      "fiabilite": 9
+    }
+  ]
+}

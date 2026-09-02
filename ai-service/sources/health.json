@@ -1,0 +1,54 @@
+{
+  "theme": "health",
+  "keywords": ["sante", "health", "maladie", "disease", "covid", "vaccin", "vaccination", "hospitalisation", "sperance de vie", "mortalite infantile", "infant mortality", "obesite", "obesity", "tabac", "tobacco", "hopital", "docteur", "hopitaux"],
+  "apis": [
+    {
+      "nom": "World Bank Health API",
+      "description": "Indicateurs de sante officiels par pays : esperance de vie, mortalite infantile, obesite, diabete.",
+      "url": "https://api.worldbank.org/v2",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["sante", "health", "mortalite infantile", "infant mortality", "mortalite maternelle", "maternal mortality", "diabete", "diabetes", "esperance de vie", "life expectancy"],
+      "params": {}
+    },
+    {
+      "nom": "Our World in Data COVID-19",
+      "description": "Serie temporelle officielle COVID-19 (cas, morts, vaccinations) mondiale et par pays.",
+      "url": "https://covid.ourworldindata.org/data/owid-covid-data.json",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["covid", "coronavirus", "pandemie", "pandemic", "cas", "cases", "morts", "deces", "deaths", "vaccination", "vaccin", "epidemie", "epidemic"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "OMS / WHO",
+      "url": "https://www.who.int/data/gho",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Observatoire mondial de la sante : statistiques officielles par pays.",
+      "fiabilite": 10
+    },
+    {
+      "nom": "Our World in Data",
+      "url": "https://ourworldindata.org/health-meta",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Donnees de sante compilees depuis des sources officielles.",
+      "fiabilite": 8
+    },
+    {
+      "nom": "CDC",
+      "url": "https://www.cdc.gov",
+      "priorite": 3,
+      "langue": "en",
+      "description": "Centres de controle des maladies (Etats-Unis).",
+      "fiabilite": 9
+    }
+  ]
+}

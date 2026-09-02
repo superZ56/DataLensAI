@@ -1,0 +1,209 @@
+[
+  {
+    "question": "les pays les plus riches du monde",
+    "tag": "economy",
+    "elapsed": 136.0,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 15,
+    "sources": [
+      "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=200&date=2022"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "les pays les plus pauvres d'Afrique",
+    "tag": "economy",
+    "elapsed": 201.5,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 30,
+    "sources": [
+      "https://tradingeconomics.com/country-list/gdp-per-capita?continent=africa"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "evolution du PIB de la France de 2000 a 2023",
+    "tag": "economy",
+    "elapsed": 171.8,
+    "chart": "line",
+    "estimated": false,
+    "n_points": 24,
+    "sources": [
+      "https://api.worldbank.org/v2/country/FR/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2000:2023"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "taux de chomage en France depuis 2010",
+    "tag": "economy",
+    "elapsed": 171.9,
+    "chart": "line",
+    "estimated": false,
+    "n_points": 16,
+    "sources": [
+      "https://api.worldbank.org/v2/country/FR/indicator/SL.UEM.TOTL.ZS?format=json&per_page=200&date=2010:2026"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "taux d'inflation dans la zone euro en 2023",
+    "tag": "economy",
+    "elapsed": 226.3,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 6,
+    "sources": [
+      "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17012024-ap"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "les pays avec la plus forte croissance economique",
+    "tag": "economy",
+    "elapsed": 173.4,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 15,
+    "sources": [
+      "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=200&date=2022"
+    ],
+    "ok": false,
+    "problems": [
+      "categorie hors sujet: Northern Mariana Islands"
+    ]
+  },
+  {
+    "question": "Classement des pays les plus puissants du monde",
+    "tag": "economy",
+    "elapsed": 226.8,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 3,
+    "sources": [
+      "https://www.forbesindia.com/article/explainers/top-10-powerful-countries-in-the-world/87201/1"
+    ],
+    "ok": false,
+    "problems": [
+      "categorie hors sujet: Asia"
+    ]
+  },
+  {
+    "question": "pays les plus endettes du monde",
+    "tag": "economy",
+    "elapsed": 228.8,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 29,
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_countries_by_external_debt"
+    ],
+    "ok": false,
+    "problems": [
+      "categorie hors sujet: Brazil"
+    ]
+  },
+  {
+    "question": "exportations de la Chine et des Etats-Unis en 2022",
+    "tag": "economy",
+    "elapsed": 184.9,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 2,
+    "sources": [
+      "https://api.worldbank.org/v2/country/CN;US/indicator/NE.EXP.GNFS.CD?format=json&per_page=200&date=2022"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "pays ou il fait le mieux vivre selon l'indice de developpement humain",
+    "tag": "economy",
+    "elapsed": 248.0,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 15,
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index"
+    ],
+    "ok": false,
+    "problems": [
+      "categorie hors sujet: Europe and Central Asia"
+    ]
+  },
+  {
+    "question": "les 10 plus grandes economies du monde",
+    "tag": "economy",
+    "elapsed": 194.0,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 15,
+    "sources": [
+      "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2022"
+    ],
+    "ok": false,
+    "problems": [
+      "categorie hors sujet: OECD members"
+    ]
+  },
+  {
+    "question": "evolution du prix du petrole de 2000 a 2023",
+    "tag": "economy",
+    "elapsed": 287.7,
+    "chart": "line",
+    "estimated": true,
+    "n_points": 6,
+    "sources": [
+      "https://www.eia.gov/totalenergy/index.php"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "taux de pauvrete au Senegal et au Mali",
+    "tag": "economy",
+    "elapsed": 223.9,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 2,
+    "sources": [
+      "https://donnees.banquemondiale.org/?locations=ML-SN"
+    ],
+    "ok": true,
+    "problems": []
+  },
+  {
+    "question": "les pays qui produisent le plus d'or",
+    "tag": "economy",
+    "elapsed": 196.8,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 28,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lists_of_countries_by_mineral_production"
+    ],
+    "ok": false,
+    "problems": [
+      "categorie hors sujet: China *"
+    ]
+  },
+  {
+    "question": "comparaison du PIB de l'Allemagne et du Royaume-Uni depuis 2010",
+    "tag": "economy",
+    "elapsed": 168.1,
+    "chart": "line",
+    "estimated": false,
+    "n_points": 16,
+    "sources": [
+      "https://api.worldbank.org/v2/country/DE;GB/indicator/NY.GDP.MKTP.CD?format=json&per_page=200&date=2010:2025"
+    ],
+    "ok": true,
+    "problems": []
+  }
+]

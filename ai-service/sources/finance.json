@@ -1,0 +1,68 @@
+{
+  "theme": "finance",
+  "keywords": ["finance", "bourse", "stock market", "crypto", "cryptomonnaie", "bitcoin", "ethereum", "action", "share", "obligation", "bond", "taux d interet", "interest rate", "or", "gold", "argent", "indice", "index", "s&p", "cac 40"],
+  "apis": [
+    {
+      "nom": "CoinGecko API",
+      "description": "Capitalisation, prix et volumes des cryptomonnaies (sans cle pour les donnees de base).",
+      "url": "https://api.coingecko.com/api/v3/coins/markets",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["crypto", "cryptomonnaie", "bitcoin", "ethereum", "coin", "capitalisation"],
+      "params": {}
+    },
+    {
+      "nom": "CoinCap API",
+      "description": "Capitalisation des actifs crypto en USD.",
+      "url": "https://api.coincap.io/v2/assets",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["crypto", "cryptomonnaie", "bitcoin", "ethereum"],
+      "params": {}
+    },
+    {
+      "nom": "Frankfurter API",
+      "description": "Taux de change historiques et quotidiens (gratuit, sans cle).",
+      "url": "https://api.frankfurter.app/latest",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["taux de change", "exchange rate", "devise", "euro", "forex"],
+      "params": {}
+    },
+    {
+      "nom": "Blockchain.com Prix Historique",
+      "description": "Prix historique quotidien du bitcoin en USD depuis 2010 (gratuit, sans cle).",
+      "url": "https://api.blockchain.info/charts/market-price",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["prix", "prix du bitcoin", "bitcoin", "evolution", "cours", "price", "historique"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "Trading Economics",
+      "url": "https://tradingeconomics.com",
+      "priorite": 2,
+      "langue": "en",
+      "description": "Indicateurs financiers et macroeconomiques (fiabilite moyenne).",
+      "fiabilite": 6
+    },
+    {
+      "nom": "Investing.com",
+      "url": "https://www.investing.com",
+      "priorite": 3,
+      "langue": "en",
+      "description": "Cotations et indices boursiers (fiabilite moyenne).",
+      "fiabilite": 6
+    }
+  ]
+}

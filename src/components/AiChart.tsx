@@ -1,35 +1,36 @@
 "use client";
 
-import { useMemo, type ReactNode } from "react";
-import type { AiChartResult } from "@/charts/types";
-import { parseAiResult, toChartInput, toPieChartProps } from "@/charts/aiData";
-import LineChart from "@/charts/LineChart";
-import BarChart from "@/charts/BarChart";
-import PieChart from "@/charts/PieChart";
+import { useEffect, useMemo, useRef } from "react";
+import * as echarts from "echarts";
+import type { FinalResponse } from "frontend_helpers/types";
+import { parseInput } from "frontend_helpers/validate";
+import { toEChartsOption } from "frontend_helpers/transforms";
 
 interface AiChartProps {
-  result: AiChartResult | string;
+  result: FinalResponse | string;
   className?: string;
 }
 
+// Affiche n'importe quel type de graphique recommande par le backend :
+// les options ECharts sont construites depuis le JSON par frontend_helpers.
 export default function AiChart({ result, className = "" }: AiChartProps) {
-  const parsed = useMemo(() => parseAiResult(result), [result]);
+  const parsed = useMemo(() => parseInput(result), [result]);
+  const chartRef = useRef<HTMLDivElement>(null);
+  const instanceRef = useRef<echarts.ECharts | null>(null);
+
   const isEmpty = parsed.data.length === 0;
 
-  let chart: ReactNode;
-  switch (parsed.chart_type) {
-    case "pie":
-      chart = <PieChart {...toPieChartProps(parsed)} />;
-      break;
-    case "line":
-      chart = <LineChart {...toChartInput(parsed)} />;
-      break;
-    case "horizontal_bar":
-      chart = <BarChart {...toChartInput(parsed)} />;
-      break;
-    default:
-      chart = <BarChart {...toChartInput(parsed)} />;
-  }
+  useEffect(() => {
+    if (!chartRef.current || isEmpty) return;
+    if (!instanceRef.current) {
+      instanceRef.current = echarts.init(chartRef.current);
+    }
+    instanceRef.current.setOption(toEChartsOption(parsed), true);
+
+    const handleResize = () => instanceRef.current?.resize();
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, [parsed, isEmpty]);
 
   return (
     <div
@@ -64,7 +65,7 @@ export default function AiChart({ result, className = "" }: AiChartProps) {
           Aucune donnée exploitable pour tracer un graphique.
         </div>
       ) : (
-        <div className="h-80 w-full">{chart}</div>
+        <div ref={chartRef} className="h-80 w-full" />
       )}
 
       {parsed.sources && parsed.sources.length > 0 && (

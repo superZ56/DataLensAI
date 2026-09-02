@@ -1,0 +1,86 @@
+[
+  {
+    "question": "les pays les plus riches du monde",
+    "tag": "economy",
+    "elapsed": 7.1,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 20,
+    "sources": [
+      "https://objectif-ast.fr/classement-pib-pays-riches-monde/"
+    ],
+    "ok": true,
+    "problems": [],
+    "warnings": [
+      "categorie hors sujet: États-Unis"
+    ]
+  },
+  {
+    "question": "les pays les plus pauvres d'Afrique",
+    "tag": "economy",
+    "elapsed": 22.7,
+    "chart": "bar",
+    "estimated": true,
+    "n_points": 0,
+    "sources": [],
+    "ok": true,
+    "problems": [],
+    "warnings": []
+  },
+  {
+    "question": "evolution du PIB de la France de 2000 a 2023",
+    "tag": "economy",
+    "elapsed": 36.5,
+    "chart": "bar",
+    "estimated": true,
+    "n_points": 0,
+    "sources": [],
+    "ok": true,
+    "problems": [],
+    "warnings": []
+  },
+  {
+    "question": "taux de chomage en France depuis 2010",
+    "tag": "economy",
+    "elapsed": 25.5,
+    "chart": "bar",
+    "estimated": true,
+    "n_points": 0,
+    "sources": [],
+    "ok": true,
+    "problems": [],
+    "warnings": []
+  },
+  {
+    "question": "taux d'inflation dans la zone euro en 2023",
+    "tag": "economy",
+    "elapsed": 10.2,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 3,
+    "sources": [
+      "https://www.itg.fr/portage-salarial/actualites/2023-avril/inflation-zone-euro-devient-preoccupante"
+    ],
+    "ok": true,
+    "problems": [],
+    "warnings": [
+      "categorie hors sujet: Salaire de base conventionnel"
+    ]
+  },
+  {
+    "question": "les pays avec la plus forte croissance economique",
+    "tag": "economy",
+    "elapsed": 101.2,
+    "chart": "bar",
+    "estimated": false,
+    "n_points": 29,
+    "sources": [
+      "https://api.frankfurter.app/latest?from=EUR"
+    ],
+    "ok": true,
+    "problems": [],
+    "warnings": [
+      "categorie hors sujet: AUD"
+    ]
+  }
+]

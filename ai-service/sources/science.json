@@ -1,0 +1,65 @@
+{
+  "theme": "science",
+  "keywords": ["science", "espace", "space", "nasa", "planete", "planet", "etoile", "star", "astronomie", "astronomy", "physique", "biologie", "chercheur", "research", "publication", "livre", "book", "universite", "galaxie", "fusee", "rocket", "lancement", "launch"],
+  "apis": [
+    {
+      "nom": "SpaceX API",
+      "description": "Lancements spatiaux SpaceX (historique, missions, fusees).",
+      "url": "https://api.spacexdata.com/v5/launches/query",
+      "priorite": 1,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["spacex", "fusee", "lancement", "launch", "rocket", "espace"],
+      "params": {}
+    },
+    {
+      "nom": "USGS Earthquakes API",
+      "description": "Seismes recents dans le monde (magnitude, localisation) — donnees officielles du USGS.",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+      "priorite": 2,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["seisme", "earthquake", "tremblement de terre", "magnitude", "geologie", "tectonique"],
+      "params": {}
+    },
+    {
+      "nom": "Open Library API",
+      "description": "Bibliotheque ouverte : livres populaires par sujet.",
+      "url": "https://openlibrary.org/subjects/popular.json",
+      "priorite": 3,
+      "gratuit": true,
+      "auth": null,
+      "format": "json",
+      "indicateurs": ["livre", "book", "bibliotheque", "reading"],
+      "params": {}
+    }
+  ],
+  "websites": [
+    {
+      "nom": "NASA",
+      "url": "https://www.nasa.gov",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Agence spatiale americaine.",
+      "fiabilite": 10
+    },
+    {
+      "nom": "ESA",
+      "url": "https://www.esa.int",
+      "priorite": 1,
+      "langue": "en",
+      "description": "Agence spatiale europeenne.",
+      "fiabilite": 10
+    },
+    {
+      "nom": "Wikipedia",
+      "url": "https://fr.wikipedia.org",
+      "priorite": 3,
+      "langue": "fr",
+      "description": "Encyclopedie libre (fiabilite moyenne, utile en repli).",
+      "fiabilite": 5
+    }
+  ]
+}
